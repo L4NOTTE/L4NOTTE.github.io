@@ -1025,14 +1025,14 @@
             color: #e999bd
         }
 
-        .ad-layout {
+        .filter-layout {
             display: grid;
             grid-template-columns: .75fr 1.25fr;
             align-items: center;
             gap: 60px
         }
 
-        .ad-layout p {
+        .filter-layout p {
             margin: 20px 0
         }
 
@@ -1067,7 +1067,7 @@
             transform: translateX(20px)
         }
 
-        .ad-control {
+        .filter-control {
             display: flex;
             align-items: center;
             gap: 12px;
@@ -1075,7 +1075,7 @@
             font-weight: 600
         }
 
-        .ad-window {
+        .filter-window {
             background: var(--white);
             border-radius: 18px;
             border: 1px solid var(--line);
@@ -1083,7 +1083,7 @@
             box-shadow: 0 15px 50px #44323b0d
         }
 
-        .ad-header {
+        .filter-header {
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -1092,7 +1092,7 @@
             font-size: 12px
         }
 
-        .ad-header .label {
+        .filter-header .label {
             color: var(--pink);
             font-weight: 600
         }
@@ -1137,14 +1137,14 @@
             color: #a76c89
         }
 
-        .ads {
+        .sample-tiles {
             min-width: 0;
             overflow: hidden;
             opacity: 1;
             transition: opacity .2s
         }
 
-        .ad-banner {
+        .sample-tile {
             padding: 12px 8px;
             background: #f5dae7;
             border: 1px dashed #c97b9d;
@@ -1155,23 +1155,23 @@
             min-width: 110px
         }
 
-        .ad-banner strong {
+        .sample-tile strong {
             display: block;
             font-size: 15px;
             margin-top: 5px
         }
 
-        .ad-window.blocked .mock-article {
+        .filter-window.blocked .mock-article {
             grid-template-columns: minmax(0, 1fr) 0px;
             gap: 0
         }
 
-        .ad-window.blocked .ads {
+        .filter-window.blocked .sample-tiles {
             opacity: 0;
             pointer-events: none
         }
 
-        .ad-status {
+        .filter-summary {
             border-top: 1px solid var(--line);
             padding: 11px 18px;
             font-size: 11px;
@@ -1332,7 +1332,7 @@
                 padding-top: 20px
             }
 
-            .ad-layout {
+            .filter-layout {
                 gap: 30px
             }
         }
@@ -1430,7 +1430,7 @@
 
             .feature-grid,
             .performance-layout,
-            .ad-layout,
+            .filter-layout,
             .downloads {
                 grid-template-columns: 1fr
             }
@@ -1496,7 +1496,7 @@
                 font-size: 11px
             }
 
-            .ad-layout {
+            .filter-layout {
                 gap: 25px
             }
 
@@ -1506,7 +1506,7 @@
                 gap: 12px
             }
 
-            .ad-banner {
+            .sample-tile {
                 min-width: 95px
             }
 
@@ -1556,7 +1556,7 @@
                 grid-template-columns: minmax(0, 1fr) 86px
             }
 
-            .ad-banner {
+            .sample-tile {
                 min-width: 82px;
                 padding: 8px 5px
             }
@@ -1807,7 +1807,7 @@
         }
 
         .hero h1 em,
-        .ad-layout h2 em {
+        .filter-layout h2 em {
             font-family: inherit;
             font-weight: 450;
             font-style: normal;
@@ -2099,16 +2099,16 @@
             font-size: 23px
         }
 
-        .ad-layout {
+        .filter-layout {
             grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr);
             gap: 64px
         }
 
-        .ad-intro p {
+        .filter-intro p {
             max-width: 400px
         }
 
-        .ad-control {
+        .filter-control {
             margin: 24px 0;
             color: #e3e5ed
         }
@@ -2136,7 +2136,7 @@
             height: 17px
         }
 
-        .ad-window {
+        .filter-window {
             background: #141820;
             border: 1px solid #ffffff1c;
             border-radius: 18px;
@@ -2144,7 +2144,7 @@
             min-width: 0
         }
 
-        .ad-header {
+        .filter-header {
             background: #1b2029;
             border-bottom: 1px solid var(--line);
             padding: 15px 20px;
@@ -2176,12 +2176,12 @@
             background: #e66da6
         }
 
-        .ad-header .label {
+        .filter-header .label {
             color: #e7adca;
             text-align: right
         }
 
-        .ad-window.blocked .ad-header .label {
+        .filter-window.blocked .filter-header .label {
             color: #9fdfc8
         }
 
@@ -2298,11 +2298,11 @@
             background: #9fdfc8
         }
 
-        .blocked .ad-log b {
+        .blocked .sample-request b {
             color: #f0a2c9
         }
 
-        .blocked .ad-log .log-dot {
+        .blocked .sample-request .log-dot {
             background: #f0a2c9
         }
 
@@ -2355,14 +2355,14 @@
             margin: 7px 0
         }
 
-        .ads {
+        .sample-tiles {
             min-width: 0;
             overflow: hidden;
             transform: translateX(0);
             transition: opacity .25s, transform .4s
         }
 
-        .ad-banner {
+        .sample-tile {
             background: #482a3d;
             border: 1px dashed #bb7297;
             color: #efb5d3;
@@ -2373,7 +2373,7 @@
             padding: 8px
         }
 
-        .ad-banner strong {
+        .sample-tile strong {
             font-size: 11px;
             line-height: 1.35
         }
@@ -2383,13 +2383,13 @@
             gap: 0
         }
 
-        .blocked .ads {
+        .blocked .sample-tiles {
             transform: translateX(14px);
             visibility: hidden;
             transition: opacity .2s, transform .4s, visibility 0s .4s
         }
 
-        .ad-status {
+        .filter-summary {
             color: #9fa9ba;
             font-size: 11px;
             padding: 12px 20px;
@@ -2484,7 +2484,7 @@
                 font-size: clamp(50px, 6.3vw, 75px)
             }
 
-            .ad-layout {
+            .filter-layout {
                 gap: 30px
             }
 
@@ -2538,7 +2538,7 @@
                 padding: 58px 0
             }
 
-            .ad-layout {
+            .filter-layout {
                 grid-template-columns: 1fr;
                 gap: 26px
             }
@@ -2568,7 +2568,7 @@
                 padding: 0 0 26px 20px
             }
 
-            .ad-intro p {
+            .filter-intro p {
                 max-width: none
             }
 
@@ -2598,7 +2598,7 @@
                 height: 34px
             }
 
-            .ad-header {
+            .filter-header {
                 padding: 12px
             }
 
@@ -2608,7 +2608,7 @@
                 grid-template-columns: minmax(0, 1fr) 105px
             }
 
-            .ad-banner {
+            .sample-tile {
                 min-width: 94px
             }
 
@@ -2626,7 +2626,7 @@
                 font-size: 10px
             }
 
-            .ad-status {
+            .filter-summary {
                 padding: 12px
             }
 
@@ -2634,7 +2634,7 @@
                 max-width: none
             }
 
-            .ad-header .label {
+            .filter-header .label {
                 font-size: 10px
             }
 
@@ -2674,7 +2674,7 @@
                 display: none
             }
 
-            .ad-header strong {
+            .filter-header strong {
                 font-size: 9px
             }
 
@@ -2701,12 +2701,12 @@
                 grid-template-columns: minmax(0, 1fr) 88px
             }
 
-            .ad-banner {
+            .sample-tile {
                 min-width: 80px;
                 padding: 6px 4px
             }
 
-            .ad-banner strong {
+            .sample-tile strong {
                 font-size: 10px
             }
 
@@ -2745,11 +2745,11 @@
                 inset: -10px -7px
             }
 
-            .ad-banner strong {
+            .sample-tile strong {
                 overflow-wrap: anywhere
             }
 
-            .ads {
+            .sample-tiles {
                 min-width: 0
             }
 
@@ -2763,11 +2763,11 @@
                 font-size: clamp(39px, 12.5vw, 46px)
             }
 
-            .ad-banner {
+            .sample-tile {
                 min-width: 0
             }
 
-            .ad-header .label {
+            .filter-header .label {
                 max-width: 95px
             }
         }
@@ -2854,7 +2854,7 @@
         }
 
         .hero h1 em,
-        .ad-layout h2 em {
+        .filter-layout h2 em {
             background-image: linear-gradient(100deg, #ffb1d5, #c6d0ff);
             letter-spacing: inherit
         }
@@ -3110,7 +3110,7 @@
         .chartcard,
         .methodcard,
         .download,
-        .ad-window {
+        .filter-window {
             background: #1b2330;
             border-color: #485569;
             box-shadow: 0 14px 40px #0004;
@@ -3225,17 +3225,17 @@
             color: var(--pink)
         }
 
-        .ad-layout {
+        .filter-layout {
             gap: clamp(30px, 4vw, 80px)
         }
 
-        .ad-intro p {
+        .filter-intro p {
             max-width: 580px;
             color: #d0d7e3;
             font-size: var(--page-text)
         }
 
-        .ad-control {
+        .filter-control {
             font-size: 17px
         }
 
@@ -3245,7 +3245,7 @@
             max-width: 420px
         }
 
-        .ad-header {
+        .filter-header {
             font-size: 14px;
             padding: 17px 22px;
             background: #293344
@@ -3301,16 +3301,16 @@
             background: #7789a18c
         }
 
-        .ad-banner {
+        .sample-tile {
             font-size: 12px;
             color: #ffd2e8
         }
 
-        .ad-banner strong {
+        .sample-tile strong {
             font-size: 14px
         }
 
-        .ad-status {
+        .filter-summary {
             font-size: 14px;
             color: #c6d2e4;
             background: #151e2a
@@ -3500,7 +3500,7 @@
 
             .feature-grid,
             .performance-layout,
-            .ad-layout,
+            .filter-layout,
             .downloads {
                 grid-template-columns: 1fr
             }
@@ -3531,7 +3531,7 @@
                 font-size: 17px
             }
 
-            .ad-header {
+            .filter-header {
                 font-size: 12px;
                 padding: 14px
             }
@@ -3560,16 +3560,16 @@
                 grid-template-columns: minmax(0, 1fr) 100px
             }
 
-            .ad-banner {
+            .sample-tile {
                 min-width: 90px;
                 font-size: 10px
             }
 
-            .ad-banner strong {
+            .sample-tile strong {
                 font-size: 12px
             }
 
-            .ad-status {
+            .filter-summary {
                 font-size: 13px;
                 padding: 12px
             }
@@ -3709,7 +3709,7 @@
                 grid-template-columns: minmax(0, 1fr) 84px
             }
 
-            .ad-banner {
+            .sample-tile {
                 min-width: 78px;
                 padding: 7px 5px
             }
@@ -4172,7 +4172,7 @@
         .chartcard,
         .methodcard,
         .download,
-        .ad-window {
+        .filter-window {
             background: #252527;
             border: 1px solid #444346;
             border-radius: 12px;
@@ -4224,7 +4224,7 @@
         }
 
         .methodcard p,
-        .ad-intro p,
+        .filter-intro p,
         .roadmap p,
         .download p {
             color: #c5c2c0
@@ -4235,22 +4235,22 @@
             font-size: 16px
         }
 
-        .ad-layout {
+        .filter-layout {
             grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
             gap: clamp(30px, 5vw, 90px)
         }
 
-        .ad-intro p {
+        .filter-intro p {
             font-size: var(--page-text)
         }
 
-        .ad-intro h2 {
+        .filter-intro h2 {
             font-style: normal
         }
 
-        .ad-header,
+        .filter-header,
         .filter-log,
-        .ad-status {
+        .filter-summary {
             background: #29292c;
             color: #d5d2d1;
             border-color: #444346
@@ -4568,7 +4568,7 @@
                 font-size: 17px
             }
 
-            .ad-layout {
+            .filter-layout {
                 grid-template-columns: 1fr
             }
 
@@ -5191,27 +5191,27 @@
             color: #8e2261
         }
 
-        .ad-intro p,
+        .filter-intro p,
         .filter-caption {
             color: #514e5d
         }
 
-        .ad-window {
+        .filter-window {
             background: #fffdf9;
             border: 1px solid #bab5ca;
             box-shadow: 0 12px 30px #30254812;
             border-radius: 20px
         }
 
-        .ad-header,
+        .filter-header,
         .filter-log,
-        .ad-status {
+        .filter-summary {
             background: #f0edf8;
             color: #29253d;
             border-color: #d5cfe3
         }
 
-        .ad-header .label {
+        .filter-header .label {
             color: #5d386b
         }
 
@@ -5243,7 +5243,7 @@
             color: #356542
         }
 
-        .filter-log .ad-log b {
+        .filter-log .sample-request b {
             color: #a03963
         }
 
@@ -5269,17 +5269,17 @@
             color: #7a6593
         }
 
-        .ad-banner {
+        .sample-tile {
             color: #9e315d;
             background: #ffe0e4;
             border-color: #dea2ba
         }
 
-        .ad-banner strong {
+        .sample-tile strong {
             color: #74304d
         }
 
-        .ad-control {
+        .filter-control {
             color: #302746
         }
 
@@ -5291,7 +5291,7 @@
             background: #4940bc
         }
 
-        .ad-status {
+        .filter-summary {
             color: #51465f
         }
 
@@ -5465,11 +5465,11 @@
             color: #615a72 !important
         }
 
-        .ad-window.blocked .ad-header .label {
+        .filter-window.blocked .filter-header .label {
             color: #286346
         }
 
-        .ad-window:not(.blocked) .ad-header .label {
+        .filter-window:not(.blocked) .filter-header .label {
             color: #9e315d
         }
 
@@ -5480,7 +5480,7 @@
             box-shadow: none
         }
 
-        .ad-window.blocked .filter-flow .filter-node svg {
+        .filter-window.blocked .filter-flow .filter-node svg {
             background: #dff18c;
             color: #344a20;
             border-color: #acc36a
@@ -5490,11 +5490,11 @@
             background: #357a53
         }
 
-        .filter-log .ad-log .log-dot {
+        .filter-log .sample-request .log-dot {
             background: #ba416e
         }
 
-        .ad-window:not(.blocked) .filter-log .ad-log b {
+        .filter-window:not(.blocked) .filter-log .sample-request b {
             color: #356542
         }
 
@@ -5512,6 +5512,16 @@
 
         .demo-foot button:focus-visible {
             outline-color: #2822a9
+        }
+    </style>
+    <style>
+        .sample-tile:last-child {
+            margin-bottom: 0
+        }
+
+        .filter-window.blocked .sample-tiles {
+            min-height: 0;
+            max-height: 0
         }
     </style>
 </head>
@@ -5808,23 +5818,23 @@
                 </div>
             </div>
         </section>
-        <section class="wrap section ad-layout" id="adblock">
-            <div class="ad-intro"><span class="kicker">Блокировка рекламы</span>
+        <section class="wrap section filter-layout" id="filter-demo">
+            <div class="filter-intro"><span class="kicker">Блокировка рекламы</span>
                 <h2>Всё важное.<br>Без помех.</h2>
                 <p>В Windows-версии Lumen работают сетевые и косметические фильтры. Переключите блокировщик, чтобы
                     увидеть принцип фильтрации.</p>
-                <div class="ad-control"><button aria-checked="true"
-                        aria-label="Включить демонстрацию блокировки рекламы" class="switch" id="adSwitch"
-                        role="switch"></button><span id="adText">Блокировка включена</span></div>
+                <div class="filter-control"><button aria-checked="true"
+                        aria-label="Включить демонстрацию блокировки рекламы" class="switch" id="filterSwitch"
+                        role="switch"></button><span id="filterText">Блокировка включена</span></div>
                 <div class="filter-caption"><svg>
                         <use href="#shield"></use>
                     </svg><span>Наглядная симуляция, не реальные сетевые запросы.</span></div>
             </div>
-            <div class="ad-window blocked" id="adWindow">
-                <div class="ad-header">
+            <div class="filter-window blocked" id="filterWindow">
+                <div class="filter-header">
                     <div class="terminal-title"><span
                             class="terminal-dots"><i></i><i></i><i></i></span><strong>Фильтрация запросов</strong></div>
-                    <span class="label" id="adBadge">Фильтрация активна</span>
+                    <span class="label" id="filterBadge">Фильтрация активна</span>
                 </div>
                 <div class="filter-flow">
                     <div class="flow-node"><svg>
@@ -5841,9 +5851,11 @@
                 </div>
                 <div class="filter-log">
                     <div><span class="log-dot"></span><span>article.css</span><b>Разрешено</b></div>
-                    <div class="ad-log"><span class="log-dot"></span><span>banner.js</span><b
+                    <div class="sample-request"><span class="log-dot"></span><span>banner.js</span><b
                             data-filter-status="">Заблокировано</b></div>
-                    <div class="ad-log"><span class="log-dot"></span><span>promo.png</span><b
+                    <div class="sample-request"><span class="log-dot"></span><span>promo.png</span><b
+                            data-filter-status="">Заблокировано</b></div>
+                    <div class="sample-request"><span class="log-dot"></span><span>offer.svg</span><b
                             data-filter-status="">Заблокировано</b></div>
                 </div>
                 <div class="mock-article">
@@ -5859,13 +5871,14 @@
                         <div class="line"></div>
                         <div class="line"></div>
                     </div>
-                    <aside aria-hidden="true" class="ads" id="ads">
-                        <div class="ad-banner">РЕКЛАМА<strong>Спецпредложение</strong></div>
-                        <div class="ad-banner">РЕКЛАМА<strong>Промо-блок</strong></div>
+                    <aside aria-hidden="true" class="sample-tiles" id="sample-tiles">
+                        <div class="sample-tile">РЕКЛАМА<strong>Спецпредложение</strong></div>
+                        <div class="sample-tile">РЕКЛАМА<strong>Промо-блок</strong></div>
+                        <div class="sample-tile">РЕКЛАМА<strong>Новинки</strong></div>
                     </aside>
                 </div>
-                <div aria-live="polite" class="ad-status" id="adStatus">2 условных рекламных блока скрыты · учебный
-                    пример, не реальный сайт</div>
+                <div aria-live="polite" class="filter-summary" id="filterSummary">3 условных рекламных блока скрыты ·
+                    учебный пример, не реальный сайт</div>
             </div>
         </section>
         <section class="wrap section" id="roadmap">
@@ -5953,11 +5966,11 @@
                 href="https://github.com/L4NOTTE/LUMEN-IS-Web-browser/issues">Обратная связь ↗</a></div>
     </footer>
     <script>
-        'use strict'; const $ = id => document.getElementById(id); const browser = $('browser'), query = $('query'), box = $('searchbox'), suggestions = $('suggestions'); let seq = 1, active = 1, tabs = [{ id: 1, type: 'home', q: '' }], theme = 'dark', accent = '#e66da6', ad = true; const get = () => tabs.find(t => t.id === active); const label = t => t.type === 'settings' ? 'Настройки' : t.type === 'result' ? t.q : 'Новая вкладка'; function icon(name) { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), u = document.createElementNS(s.namespaceURI, 'use'); u.setAttribute('href', '#' + name); s.append(u); return s } function render() { const t = get(); $('tabs').replaceChildren(); for (const item of tabs) { const el = document.createElement('div'); el.className = 'tab' + (item.id === active ? ' active' : ''); const b = document.createElement('button'); b.className = 'tab-title'; b.type = 'button'; b.textContent = label(item); b.title = label(item); b.setAttribute('aria-pressed', String(item.id === active)); b.onclick = () => { active = item.id; render() }; const c = document.createElement('button'); c.type = 'button'; c.className = 'close'; c.setAttribute('aria-label', 'Закрыть ' + label(item)); c.append(icon('close')); c.onclick = () => { if (tabs.length === 1) { tabs[0] = { id: ++seq, type: 'home', q: '' }; active = seq } else { let i = tabs.indexOf(item); tabs.splice(i, 1); if (active === item.id) active = tabs[Math.max(0, i - 1)].id } render() }; el.append(b, c); $('tabs').append(el) } $('start').hidden = t.type !== 'home'; $('result').hidden = t.type !== 'result'; $('settings').hidden = t.type !== 'settings'; $('resultTitle').textContent = t.q; $('address').value = t.type === 'result' ? t.q : ''; query.value = ''; closeSearch(); } function home() { Object.assign(get(), { type: 'home', q: '' }); render() } function go(q) { q = q.trim(); if (!q) return; Object.assign(get(), { type: 'result', q: q.slice(0, 200) }); query.blur(); $('address').blur(); render() } function fillSuggestions() { const q = query.value.trim(), items = q ? [q, q + ' — поиск'] : ['Lumen Browser', 'Rust', 'Настройки браузера']; $('suggestInner').replaceChildren(); for (const text of items) { const b = document.createElement('button'); b.type = 'button'; b.append(icon('search'), document.createTextNode(text)); b.onclick = () => go(text); $('suggestInner').append(b) } } function openSearch() { fillSuggestions(); box.classList.add('open'); suggestions.inert = false } function closeSearch() { box.classList.remove('open'); suggestions.inert = true } query.addEventListener('focus', openSearch); query.addEventListener('input', openSearch); box.addEventListener('focusout', () => requestAnimationFrame(() => { if (!box.contains(document.activeElement)) closeSearch() })); query.addEventListener('keydown', e => { if (e.key === 'Escape') { query.blur(); closeSearch() } }); box.addEventListener('submit', e => { e.preventDefault(); go(query.value) }); $('addressForm').addEventListener('submit', e => { e.preventDefault(); go($('address').value) }); $('newTab').onclick = () => { if (tabs.length >= 8) return; active = ++seq; tabs.push({ id: active, type: 'home', q: '' }); render(); $('tabs').scrollLeft = $('tabs').scrollWidth }; $('settingsBtn').onclick = () => { Object.assign(get(), { type: 'settings', q: '' }); render() }; $('back').onclick = home; $('returnHome').onclick = home; $('settingsHome').onclick = home; $('refresh').onclick = render; $('trySearch').onclick = () => { if (get().type !== 'home') home(); browser.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); query.focus({ preventScroll: true }) }; function applyTheme() { browser.classList.toggle('light', theme === 'light'); browser.classList.toggle('amoled', theme === 'amoled'); browser.style.setProperty('--b-accent', accent); document.querySelectorAll('[data-theme]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.theme === theme))); document.querySelectorAll('[data-color]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.color === accent))) } document.querySelectorAll('[data-theme]').forEach(b => b.onclick = () => { theme = b.dataset.theme; applyTheme() }); document.querySelectorAll('[data-color]').forEach(b => b.onclick = () => { accent = b.dataset.color; applyTheme() }); function setAd(value) { ad = value; for (const id of ['adSwitch', 'settingsAd']) $(id).setAttribute('aria-checked', String(ad)); $('adWindow').classList.toggle('blocked', ad); document.querySelectorAll('[data-filter-status]').forEach(x => x.textContent = ad ? 'Заблокировано' : 'Разрешено'); $('ads').setAttribute('aria-hidden', String(ad)); $('adText').textContent = ad ? 'Блокировка включена' : 'Блокировка выключена'; $('adBadge').textContent = ad ? 'Фильтрация активна' : 'Без фильтрации'; $('adStatus').textContent = ad ? '2 условных рекламных блока скрыты · учебный пример, не реальный сайт' : '2 условных рекламных блока видны · учебный пример, не реальный сайт' } for (const id of ['adSwitch', 'settingsAd']) $(id).onclick = () => setAd(!ad); $('resetDemo').onclick = () => { tabs = [{ id: 1, type: 'home', q: '' }]; seq = active = 1; theme = 'dark'; accent = '#e66da6'; applyTheme(); setAd(true); render() }; if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelector('.orbit').pauseAnimations(); applyTheme(); setAd(true); render();
+        'use strict'; const $ = id => document.getElementById(id); const browser = $('browser'), query = $('query'), box = $('searchbox'), suggestions = $('suggestions'); let seq = 1, active = 1, tabs = [{id: 1, type: 'home', q: ''}], theme = 'dark', accent = '#e66da6', ad = true; const get = () => tabs.find(t => t.id === active); const label = t => t.type === 'settings' ? 'Настройки' : t.type === 'result' ? t.q : 'Новая вкладка'; function icon(name) {const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), u = document.createElementNS(s.namespaceURI, 'use'); u.setAttribute('href', '#' + name); s.append(u); return s} function render() {const t = get(); $('tabs').replaceChildren(); for (const item of tabs) {const el = document.createElement('div'); el.className = 'tab' + (item.id === active ? ' active' : ''); const b = document.createElement('button'); b.className = 'tab-title'; b.type = 'button'; b.textContent = label(item); b.title = label(item); b.setAttribute('aria-pressed', String(item.id === active)); b.onclick = () => {active = item.id; render()}; const c = document.createElement('button'); c.type = 'button'; c.className = 'close'; c.setAttribute('aria-label', 'Закрыть ' + label(item)); c.append(icon('close')); c.onclick = () => {if (tabs.length === 1) {tabs[0] = {id: ++seq, type: 'home', q: ''}; active = seq} else {let i = tabs.indexOf(item); tabs.splice(i, 1); if (active === item.id) active = tabs[Math.max(0, i - 1)].id} render()}; el.append(b, c); $('tabs').append(el)} $('start').hidden = t.type !== 'home'; $('result').hidden = t.type !== 'result'; $('settings').hidden = t.type !== 'settings'; $('resultTitle').textContent = t.q; $('address').value = t.type === 'result' ? t.q : ''; query.value = ''; closeSearch();} function home() {Object.assign(get(), {type: 'home', q: ''}); render()} function go(q) {q = q.trim(); if (!q) return; Object.assign(get(), {type: 'result', q: q.slice(0, 200)}); query.blur(); $('address').blur(); render()} function fillSuggestions() {const q = query.value.trim(), items = q ? [q, q + ' — поиск'] : ['Lumen Browser', 'Rust', 'Настройки браузера']; $('suggestInner').replaceChildren(); for (const text of items) {const b = document.createElement('button'); b.type = 'button'; b.append(icon('search'), document.createTextNode(text)); b.onclick = () => go(text); $('suggestInner').append(b)} } function openSearch() {fillSuggestions(); box.classList.add('open'); suggestions.inert = false} function closeSearch() {box.classList.remove('open'); suggestions.inert = true} query.addEventListener('focus', openSearch); query.addEventListener('input', openSearch); box.addEventListener('focusout', () => requestAnimationFrame(() => {if (!box.contains(document.activeElement)) closeSearch()})); query.addEventListener('keydown', e => {if (e.key === 'Escape') {query.blur(); closeSearch()} }); box.addEventListener('submit', e => {e.preventDefault(); go(query.value)}); $('addressForm').addEventListener('submit', e => {e.preventDefault(); go($('address').value)}); $('newTab').onclick = () => {if (tabs.length >= 8) return; active = ++seq; tabs.push({id: active, type: 'home', q: ''}); render(); $('tabs').scrollLeft = $('tabs').scrollWidth}; $('settingsBtn').onclick = () => {Object.assign(get(), {type: 'settings', q: ''}); render()}; $('back').onclick = home; $('returnHome').onclick = home; $('settingsHome').onclick = home; $('refresh').onclick = render; $('trySearch').onclick = () => {if (get().type !== 'home') home(); browser.scrollIntoView({block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); query.focus({preventScroll: true})}; function applyTheme() {browser.classList.toggle('light', theme === 'light'); browser.classList.toggle('amoled', theme === 'amoled'); browser.style.setProperty('--b-accent', accent); document.querySelectorAll('[data-theme]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.theme === theme))); document.querySelectorAll('[data-color]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.color === accent)))} document.querySelectorAll('[data-theme]').forEach(b => b.onclick = () => {theme = b.dataset.theme; applyTheme()}); document.querySelectorAll('[data-color]').forEach(b => b.onclick = () => {accent = b.dataset.color; applyTheme()}); function setAd(value) {ad = value; for (const id of ['filterSwitch', 'settingsAd']) $(id).setAttribute('aria-checked', String(ad)); $('filterWindow').classList.toggle('blocked', ad); document.querySelectorAll('[data-filter-status]').forEach(x => x.textContent = ad ? 'Заблокировано' : 'Разрешено'); $('sample-tiles').setAttribute('aria-hidden', String(ad)); $('filterText').textContent = ad ? 'Блокировка включена' : 'Блокировка выключена'; $('filterBadge').textContent = ad ? 'Фильтрация активна' : 'Без фильтрации'; $('filterSummary').textContent = ad ? '3 условных рекламных блока скрыты · учебный пример, не реальный сайт' : '3 условных рекламных блока видны · учебный пример, не реальный сайт'} for (const id of ['filterSwitch', 'settingsAd']) $(id).onclick = () => setAd(!ad); $('resetDemo').onclick = () => {tabs = [{id: 1, type: 'home', q: ''}]; seq = active = 1; theme = 'dark'; accent = '#e66da6'; applyTheme(); setAd(true); render()}; if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelector('.orbit').pauseAnimations(); applyTheme(); setAd(true); render();
 
-        (() => { const ambient = document.getElementById('ambient'), control = document.getElementById('motionControl'), icon = document.getElementById('motionIcon'); const preference = matchMedia('(prefers-reduced-motion: reduce)'); let paused = false; function sync() { const stopped = paused || preference.matches; ambient.classList.toggle('paused', stopped); document.body.classList.toggle('motion-paused', stopped || document.hidden); control.setAttribute('aria-pressed', String(stopped)); control.title = stopped ? 'Возобновить анимации' : 'Приостановить анимации'; control.setAttribute('aria-label', control.title); icon.setAttribute('d', stopped ? 'M9 5l11 7-11 7Z' : 'M9 5v14M15 5v14'); control.disabled = preference.matches; if (preference.matches) control.title = 'Анимация отключена системной настройкой'; } control.addEventListener('click', () => { paused = !paused; sync() }); preference.addEventListener('change', sync); document.addEventListener('visibilitychange', () => { ambient.classList.toggle('offscreen', document.hidden); sync() }); sync() })();
+        (() => {const ambient = document.getElementById('ambient'), control = document.getElementById('motionControl'), icon = document.getElementById('motionIcon'); const preference = matchMedia('(prefers-reduced-motion: reduce)'); let paused = false; function sync() {const stopped = paused || preference.matches; ambient.classList.toggle('paused', stopped); document.body.classList.toggle('motion-paused', stopped || document.hidden); control.setAttribute('aria-pressed', String(stopped)); control.title = stopped ? 'Возобновить анимации' : 'Приостановить анимации'; control.setAttribute('aria-label', control.title); icon.setAttribute('d', stopped ? 'M9 5l11 7-11 7Z' : 'M9 5v14M15 5v14'); control.disabled = preference.matches; if (preference.matches) control.title = 'Анимация отключена системной настройкой';} control.addEventListener('click', () => {paused = !paused; sync()}); preference.addEventListener('change', sync); document.addEventListener('visibilitychange', () => {ambient.classList.toggle('offscreen', document.hidden); sync()}); sync()})();
 
-        (() => { if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return; const observer = new IntersectionObserver(entries => { for (const e of entries) if (e.isIntersecting) { e.target.classList.add('revealed'); observer.unobserve(e.target) } }, { threshold: .08 }); document.querySelectorAll('.feature,.chartcard,.methodcard,.ad-intro,.ad-window,.download').forEach(el => { if (el.getBoundingClientRect().top > innerHeight) { el.classList.add('reveal-ready'); observer.observe(el) } }) })();
+        (() => {if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return; const observer = new IntersectionObserver(entries => {for (const e of entries) if (e.isIntersecting) {e.target.classList.add('revealed'); observer.unobserve(e.target)} }, {threshold: .08}); document.querySelectorAll('.feature,.chartcard,.methodcard,.filter-intro,.filter-window,.download').forEach(el => {if (el.getBoundingClientRect().top > innerHeight) {el.classList.add('reveal-ready'); observer.observe(el)} })})();
     </script>
 </body>
 
