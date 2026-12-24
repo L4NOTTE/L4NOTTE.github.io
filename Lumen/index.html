@@ -5183,6 +5183,37 @@
             color: #514e5d !important
         }
 
+        #performance .bar-row {
+            grid-template-columns: minmax(114px, 1fr) minmax(0, 2.15fr) minmax(66px, auto);
+            gap: clamp(8px, 1vw, 14px)
+        }
+
+        #performance .bar-label {
+            min-width: 0;
+            line-height: 1.25
+        }
+
+        #performance .bar-version {
+            display: block;
+            margin-top: 4px;
+            font-size: 12px;
+            color: #514e5d;
+            font-variant-numeric: tabular-nums;
+            white-space: nowrap
+        }
+
+        @media(max-width:420px) {
+            #performance .bar-row {
+                grid-template-columns: 105px minmax(0, 1fr) minmax(64px, auto);
+                gap: 7px;
+                font-size: 14px
+            }
+
+            #performance .bar-version {
+                font-size: 11px
+            }
+        }
+
         .methodcard {
             background: #dff18c
         }
@@ -5807,36 +5838,48 @@
                     <div><span class="kicker">Тестирование</span>
                         <h2>Потребление памяти</h2>
                     </div>
-                    <p>Измеряем работу браузера на локальном стенде. Сравнение ниже предварительное.</p>
+                    <p>Снимок потребления памяти на одном ПК. Версии установленных браузеров указаны рядом с названиями.</p>
                 </div>
                 <div class="performance-layout">
                     <div class="chartcard">
-                        <div class="unit">Предварительный снимок диспетчера задач · МБ</div>
-                        <div class="bar-row"><span>Lumen*</span>
+                        <div class="unit">Снимок диспетчера задач · МБ · 24.12.2026</div>
+                        <div class="bar-row"><span class="bar-label">Lumen*<small class="bar-version">0.6.5 · WebView2</small></span>
                             <div class="bartrack">
-                                <div class="bar" style="--w:32.26%;background:#e66da6"></div>
-                            </div><span class="bar-value">482,2</span>
+                                <div class="bar" style="--w:30.21%;background:#e66da6"></div>
+                            </div><span class="bar-value">394,8</span>
                         </div>
-                        <div class="bar-row"><span>Chrome</span>
+                        <div class="bar-row"><span class="bar-label">Microsoft Edge<small class="bar-version">159.0.4402.78</small></span>
                             <div class="bartrack">
-                                <div class="bar" style="--w:79.63%"></div>
-                            </div><span class="bar-value">1 190,3</span>
+                                <div class="bar" style="--w:44.60%"></div>
+                            </div><span class="bar-value">582,8</span>
                         </div>
-                        <div class="bar-row"><span>Firefox</span>
+                        <div class="bar-row"><span class="bar-label">Opera<small class="bar-version">142.0.6098.63</small></span>
                             <div class="bartrack">
-                                <div class="bar" style="--w:100%"></div>
-                            </div><span class="bar-value">1 494,8</span>
+                                <div class="bar" style="--w:57.76%"></div>
+                            </div><span class="bar-value">754,8</span>
                         </div>
-                        <p class="chart-note">* Для Lumen показана группа WebView2, без отдельно учтённого основного
-                            процесса. Одно наблюдение при совместно открытых браузерах; не равно полному потреблению
-                            памяти и не является окончательным рейтингом.</p>
+                        <div class="bar-row"><span class="bar-label">Google Chrome<small class="bar-version">159.0.8154.112</small></span>
+                            <div class="bartrack">
+                                <div class="bar" style="--w:57.87%"></div>
+                            </div><span class="bar-value">756,2</span>
+                        </div>
+                        <div class="bar-row"><span class="bar-label">Яндекс Браузер<small class="bar-version">26.12.1.2539</small></span>
+                            <div class="bartrack">
+                                <div class="bar" style="--w:69.43%"></div>
+                            </div><span class="bar-value">907,3</span>
+                        </div>
+                        <div class="bar-row"><span class="bar-label">Firefox<small class="bar-version">162.0.1</small></span>
+                            <div class="bartrack">
+                                <div class="bar" style="--w:100.00%"></div>
+                            </div><span class="bar-value">1 306,8</span>
+                        </div>
+                        <p class="chart-note">* Lumen: показана только группа «Диспетчер WebView2 (14)», Runtime 159.0.4402.78, а не полная память браузера. Принадлежность всех процессов Lumen не установлена. Версии указаны по установленным приложениям на ПК. Это разовый снимок: число вкладок, сайты и нагрузка неизвестны. Не контролируемый тест и не рейтинг скорости.</p>
                     </div>
                     <div class="methodcard">
                         <div>
-                            <h3>Отдельные замеры Lumen</h3>
+                            <h3>Предыдущий замер Lumen 0.5.0</h3>
                             <div class="metric">360,9 <span style="font-size:.38em;letter-spacing:0">МиБ</span></div>
-                            <p>Медиана private memory семейства процессов Lumen 0.5.0 с одной вкладкой. Пять прогонов на
-                                Windows, локальная HTTP-нагрузка.</p>
+                            <p>Исторический отдельный тест: медиана private memory семейства процессов Lumen 0.5.0 с одной вкладкой. Пять прогонов на Windows, локальная HTTP-нагрузка. Не часть снимка выше.</p>
                         </div><a class="textlink"
                             href="https://github.com/L4NOTTE/LUMEN-IS-Web-browser/blob/main/PERFORMANCE.md"
                             rel="noopener" target="_blank">Методика измерений ↗</a>
